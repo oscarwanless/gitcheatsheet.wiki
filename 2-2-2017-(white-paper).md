@@ -6,7 +6,7 @@
 .audience use case
 .out of date does not 
 
-*white paper*
+**white paper**
 
 title 
 overview 
