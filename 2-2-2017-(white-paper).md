@@ -1,4 +1,4 @@
-white paper (what not to do)
+**white paper (what not to do)**
 
 .too much info 
 .weird format, no format 
@@ -6,7 +6,7 @@ white paper (what not to do)
 .audience use case
 .out of date does not 
 
-white paper 
+*white paper*
 
 title 
 overview 
